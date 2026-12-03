@@ -30,7 +30,7 @@ Urban air-quality management in India faces three operational gaps:
 2. **Spatial Attribution Blindness:** Ground CAAQMS stations report point concentrations without correlating wind vectors, H3 spatial neighborhoods, and satellite column observations to nearby industrial zones.
 3. **Manual Compliance Latency:** Translating exceedance events into traceable, tamper-evident regulatory audit trails is slow and fragmented.
 
-**VayuSense** addresses all three through a decoupled polyglot architecture:
+**VayuSense** addresses all three through a scalable, decoupled polyglot architecture designed for real-time environmental intelligence:
 - **Client & BFF Control Plane (`frontend/` — Next.js 14 App Router):** Interactive Mapbox GL JS GIS workspace, Uber H3 spatial visualization, 72-hour forecast comparison UI, SSE live telemetry streaming, Sentinel-5P satellite sync, and SHA-256 audit ledger export.
 - **72-Hour Forecast & Atmospheric Diagnostics Microservice (`delhi_pm25_openmeteo_complete 2/` — FastAPI):** Serves persistence, standalone XGBoost, and experimental aerosol-PBL coupled 72-hour PM2.5 trajectories with CPCB AQI mapping and `1000–975 hPa` inversion diagnostics using Open-Meteo weather and CAMS PM2.5 seeds.
 - **Spatial AI & Multi-Agent Orchestration Service (`backend/` — FastAPI + CrewAI + PostGIS):** Runs 12-hour weighted Random Forest (40%) + XGBoost (60%) scenario simulations and a 3-agent CrewAI pipeline (`Spatial Air Quality Analyst`, `Industrial Emissions Compliance Auditor`, `Environmental Policy and Mitigation Planner`) backed by Gemini and PostGIS.
