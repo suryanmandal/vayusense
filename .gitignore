@@ -1,5 +1,13 @@
 node_modules
 
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# macOS metadata
+.DS_Store
+
 # Large data files and models exceeding GitHub limits
 *.csv
 *.xlsx
