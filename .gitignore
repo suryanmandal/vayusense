@@ -5,8 +5,21 @@ node_modules
 .env.*
 !.env.example
 
-# macOS metadata
+# macOS & IDE metadata
 .DS_Store
+
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+backend/.venv/
+
+# Local databases & logs
+*.sqlite
+*.sqlite3
+*.db
+*.log
 
 # Large data files and models exceeding GitHub limits
 *.csv
@@ -17,5 +30,3 @@ data/
 ml model1/data/
 vayusense_ml_project/data/
 node_modules/
-backend/.venv/
-.venv/
