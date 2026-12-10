@@ -209,5 +209,5 @@ Open **`http://localhost:3000`** in your browser.
 
 To maintain transparent engineering rigor during capstone evaluation:
 - **Coupled Mode Transparency:** In the 72-hour forecast service, `coupled_is_experimental: true` explicitly flags that shortwave dimming and PBL adjustments are heuristic sensitivity transforms layered over a 1-hour-ahead CPCB-trained XGBoost baseline rather than a full prognostic WRF-Chem PDE solver.
-- **No Silent Demo Substitution:** When `FORECAST_SERVICE_URL` or Open-Meteo is unreachable, `/api/forecast/models` returns HTTP `503` explicitly rather than silently substituting demonstration data.
+- **No Silent Demo Substitution:** When `FORECAST_SERVICE_URL` or Open-Meteo is unreachable, `/api/forecast/models` returns HTTP `503` explicitly rather than silently substituting demonstration data.  
 - **Documentation Suite:** See [SYSTEM_ARCHITECTURE.md](SYSTEM_ARCHITECTURE.md), [Architecture.md](Architecture.md), [SIH26082_Assessment.md](SIH26082_Assessment.md), and [TEAM_HANDBOOK.md](TEAM_HANDBOOK.md) for deep-dive technical audits and design rationale.
