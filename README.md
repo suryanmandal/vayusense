@@ -10,7 +10,7 @@
 
 ---
 
-## Table of Contents
+## Table of Contents 
 
 1. [Problem Statement & Executive Overview](#1-problem-statement--executive-overview)
 2. [System Architecture Blueprint](#2-system-architecture-blueprint)
